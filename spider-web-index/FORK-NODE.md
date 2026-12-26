@@ -7,5 +7,6 @@
 - Upstream source (reference only): `BaaRai/ARTEX`
 - PR target: this repository's own `main` branch only.
 - Upstream PR: **NOT OPENED**.
-- Scope: documentation-only lineage record; no runtime integration or deployment claim.
+- Upstream license: AGPL-3.0, verified from upstream LICENSE: https://github.com/BaaRai/ARTEX/blob/main/LICENSE.
+- Scope: documentation-only lineage record; no source code or original README changed.
 - State at creation: OPEN / UNMERGED.
